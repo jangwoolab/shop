@@ -1,4 +1,5 @@
-FROM openjdk:17-jdk-slim
+# FROM openjdk:17-jdk-slim
+FROM eclipse-temurin:17-jdk
 ENV APP_HOME=/app/
 WORKDIR ${APP_HOME}
 COPY build/libs/*.jar shop.jar

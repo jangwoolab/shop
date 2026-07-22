@@ -3,7 +3,7 @@ version: '3.8'
 services:
   web:
     container_name: web
-    image: kite01/shop
+    image: jangwoolab/shop
     restart: always
     ports:
       - '80:9898'
